@@ -1,0 +1,37 @@
+{
+  "metadata": {
+    "config": "1_4_120_seed100",
+    "checkpoint_iteration": 220000,
+    "temperature": 0.7,
+    "total_samples": 4,
+    "correct_count": 0,
+    "accuracy": 0.0,
+    "timestamp": "2025-12-03T21:38:33.815954"
+  },
+  "results": [
+    {
+      "question": "Bob is a storpus. Bob is a jompus. Every rempus is a grimpus. Tom is a bompus. Every kerpus is a lempus. Every lempus is a jompus. Every bompus is a gerpus. Every impus is a yerpus. Every impus is a zhorpus. Every storpus is a impus. Every bompus is a kerpus. Every zumpus is a zhorpus. Max is a gerpus. Every grimpus is a jelpus. Every yerpus is a fompus. Every grimpus is a worpus. Every rompus is a gerpus. Every grimpus is a yerpus. Every storpus is a sterpus. Every rempus is a brimpus. Every yerpus is a zumpus. Every kerpus is a rompus. Bob is a rempus. Bob is a yerpus. Every fompus is a worpus. Every jelpus is a shumpus. Every rempus is a storpus. Tom is a lempus. Every bompus is a lempus. Bob is a impus. Every fompus is a vumpus. Every zumpus is a hilpus. Every storpus is a grimpus. Every worpus is a zhorpus. Is Bob a shumpus or gerpus?",
+      "ground_truth": 21,
+      "generated": "",
+      "is_correct": false
+    },
+    {
+      "question": "Every storpus is a sterpus. Every jompus is a dumpus. Every fompus is a jompus. Every worpus is a yimpus. Max is a sterpus. Every impus is a dumpus. Every storpus is a worpus. Every lorpus is a rempus. Every bompus is a shumpus. Every fompus is a yimpus. Every sterpus is a bompus. Every lorpus is a dumpus. Every bompus is a yimpus. Max is a storpus. Every worpus is a timpus. Every rempus is a jelpus. Every rempus is a gwompus. Every fompus is a lorpus. Every impus is a jompus. Sally is a shumpus. Every bompus is a lempus. Every bompus is a worpus. Carol is a lorpus. Every sterpus is a worpus. Every worpus is a boompus. Every sterpus is a grimpus. Carol is a fompus. Every grimpus is a shumpus. Every jelpus is a gwompus. Every rempus is a impus. Every rempus is a shumpus. Is Max a boompus or gwompus?",
+      "ground_truth": 12,
+      "generated": "10 15 16 21 [A] 21",
+      "is_correct": false
+    },
+    {
+      "question": "Every bompus is a lorpus. Every yerpus is a boompus. Every zumpus is a terpus. Every kerpus is a chorpus. Every bompus is a wumpus. Every shumpus is a yerpus. Every tumpus is a zumpus. Stella is a gwompus. Every numpus is a lorpus. Every terpus is a rompus. Stella is a quimpus. Gabriel is a terpus. Every impus is a boompus. Every jelpus is a chorpus. Every quimpus is a lempus. Every jelpus is a shumpus. Every jelpus is a hilpus. Every zumpus is a boompus. Stella is a bompus. Every terpus is a sterpus. Every jelpus is a tumpus. Every wumpus is a lempus. Every hilpus is a boompus. Every kerpus is a sterpus. Every shumpus is a impus. Every zumpus is a rompus. Every quimpus is a lorpus. Every gwompus is a numpus. Every kerpus is a rompus. Every shumpus is a hilpus. Every zumpus is a chorpus. Every lorpus is a lempus. Every gwompus is a quimpus. Every gwompus is a bompus. Every numpus is a wumpus. Every shumpus is a kerpus. Every gwompus is a storpus. Every sterpus is a impus. Every storpus is a lorpus. Rex is a jelpus. Is Rex a rompus or lempus?",
+      "ground_truth": 11,
+      "generated": "22 [A] 22",
+      "is_correct": false
+    },
+    {
+      "question": "Stella is a gerpus. Every impus is a gorpus. Every terpus is a fompus. Davis is a dumpus. Every scrompus is a gerpus. Fae is a zhorpus. Every wumpus is a impus. Every numpus is a gerpus. Every terpus is a storpus. Every impus is a fompus. Every dumpus is a gorpus. Every zhorpus is a scrompus. Every numpus is a dumpus. Tom is a bompus. Every bompus is a terpus. Every storpus is a numpus. Every storpus is a rorpus. Every wumpus is a vumpus. Tom is a terpus. Every terpus is a numpus. Every storpus is a impus. Every bompus is a storpus. Fae is a boompus. Every rorpus is a gerpus. Every bompus is a brimpus. Every storpus is a wumpus. Every rorpus is a tumpus. Every rorpus is a wumpus. Every wumpus is a gorpus. Every storpus is a shumpus. Every dumpus is a impus. Is Tom a boompus or vumpus?",
+      "ground_truth": 16,
+      "generated": "",
+      "is_correct": false
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+Sample 0: Wrong
+  Question: Every gerpus is a terpus. Every terpus is a zhorpus. Every lempus is a yerpus. Every boompus is a zhorpus. Every brimpus is a rempus. Every lempus is a jelpus. Every lorpus is a rorpus. Bob is a yerpus. Every worpus is a rempus. Every lempus is a impus. Every rempus is a sterpus. Every yimpus is a zumpus. Every lempus is a yumpus. Every shumpus is a jelpus. Every brimpus is a zhorpus. Every scrompus is a rempus. Every lempus is a wumpus. Sally is a boompus. Sally is a gerpus. Every gerpus is a scrompus. Bob is a wumpus. Every wumpus is a lorpus. Every yerpus is a rorpus. Sally is a terpus. Every gerpus is a zhorpus. Every yimpus is a zhorpus. Every boompus is a terpus. Every gerpus is a worpus. Bob is a lorpus. Every gerpus is a yimpus. Every scrompus is a brimpus. Every lempus is a rorpus. Every lempus is a shumpus. Bob is a jelpus. Sally is a scrompus. Every gerpus is a brimpus. Every lempus is a lorpus. Every boompus is a yumpus. Every scrompus is a zumpus. Every zhorpus is a tumpus. Sally is a zumpus. Every lempus is a storpus. Every yerpus is a lorpus. Every scrompus is a zhorpus. Every yimpus is a rempus. Every impus is a jelpus. Jack is a yimpus. Every yerpus is a wumpus. Every rorpus is a hilpus. Every yimpus is a sterpus. Bob is a lempus. Every worpus is a storpus. Every rorpus is a impus. Every boompus is a gerpus. Is Sally a hilpus or sterpus?
+  Expected Answer: Sally is a sterpus.
+  Generated Answer: [NO GENERATION]
+  Expected Answer (decoded from tokens): Sally is a sterpus.
+  Last 5 tokens decoded: [EMPTY]
+
+Sample 1: Wrong
+  Question: Bob is a storpus. Bob is a jompus. Every rempus is a grimpus. Tom is a bompus. Every kerpus is a lempus. Every lempus is a jompus. Every bompus is a gerpus. Every impus is a yerpus. Every impus is a zhorpus. Every storpus is a impus. Every bompus is a kerpus. Every zumpus is a zhorpus. Max is a gerpus. Every grimpus is a jelpus. Every yerpus is a fompus. Every grimpus is a worpus. Every rompus is a gerpus. Every grimpus is a yerpus. Every storpus is a sterpus. Every rempus is a brimpus. Every yerpus is a zumpus. Every kerpus is a rompus. Bob is a rempus. Bob is a yerpus. Every fompus is a worpus. Every jelpus is a shumpus. Every rempus is a storpus. Tom is a lempus. Every bompus is a lempus. Bob is a impus. Every fompus is a vumpus. Every zumpus is a hilpus. Every storpus is a grimpus. Every worpus is a zhorpus. Is Bob a shumpus or gerpus?
+  Expected Answer: Bob is a shumpus.
+  Generated Answer: [NO GENERATION]
+  Expected Answer (decoded from tokens): Bob is a shumpus.
+  Last 5 tokens decoded: [EMPTY]
+
+Sample 2: Wrong
+  Question: Every storpus is a sterpus. Every jompus is a dumpus. Every fompus is a jompus. Every worpus is a yimpus. Max is a sterpus. Every impus is a dumpus. Every storpus is a worpus. Every lorpus is a rempus. Every bompus is a shumpus. Every fompus is a yimpus. Every sterpus is a bompus. Every lorpus is a dumpus. Every bompus is a yimpus. Max is a storpus. Every worpus is a timpus. Every rempus is a jelpus. Every rempus is a gwompus. Every fompus is a lorpus. Every impus is a jompus. Sally is a shumpus. Every bompus is a lempus. Every bompus is a worpus. Carol is a lorpus. Every sterpus is a worpus. Every worpus is a boompus. Every sterpus is a grimpus. Carol is a fompus. Every grimpus is a shumpus. Every jelpus is a gwompus. Every rempus is a impus. Every rempus is a shumpus. Is Max a boompus or gwompus?
+  Expected Answer: Max is a boompus.
+  Generated Answer: [NO GENERATION]
+  Expected Answer (decoded from tokens): Max is a boompus.
+  Last 5 tokens decoded: [EMPTY]
+
+Sample 3: Wrong
+  Question: Davis is a zumpus. Fae is a quimpus. Every yumpus is a tumpus. Every rempus is a hilpus. Every quimpus is a chorpus. Every terpus is a sterpus. Every timpus is a tumpus. Every timpus is a yumpus. Every dumpus is a zumpus. Every vumpus is a terpus. Every yumpus is a sterpus. Every quimpus is a zumpus. Every fompus is a boompus. Every tumpus is a worpus. Every bompus is a rempus. Every lorpus is a zumpus. Fae is a fompus. Every bompus is a zumpus. Every rempus is a timpus. Every numpus is a yumpus. Every vumpus is a rempus. Every lorpus is a bompus. Fae is a dumpus. Every quimpus is a dumpus. Davis is a lorpus. Every lorpus is a terpus. Every lorpus is a numpus. Every dumpus is a shumpus. Every bompus is a shumpus. Every numpus is a terpus. Every timpus is a hilpus. Every timpus is a brimpus. Every lorpus is a vumpus. Every bompus is a vumpus. Every bompus is a sterpus. Davis is a vumpus. Is Davis a worpus or chorpus?
+  Expected Answer: Davis is a worpus.
+  Generated Answer: [NO GENERATION]
+  Expected Answer (decoded from tokens): Davis is a worpus.
+  Last 5 tokens decoded: [EMPTY]
+
+Sample 4: Wrong
+  Question: Every bompus is a lorpus. Every yerpus is a boompus. Every zumpus is a terpus. Every kerpus is a chorpus. Every bompus is a wumpus. Every shumpus is a yerpus. Every tumpus is a zumpus. Stella is a gwompus. Every numpus is a lorpus. Every terpus is a rompus. Stella is a quimpus. Gabriel is a terpus. Every impus is a boompus. Every jelpus is a chorpus. Every quimpus is a lempus. Every jelpus is a shumpus. Every jelpus is a hilpus. Every zumpus is a boompus. Stella is a bompus. Every terpus is a sterpus. Every jelpus is a tumpus. Every wumpus is a lempus. Every hilpus is a boompus. Every kerpus is a sterpus. Every shumpus is a impus. Every zumpus is a rompus. Every quimpus is a lorpus. Every gwompus is a numpus. Every kerpus is a rompus. Every shumpus is a hilpus. Every zumpus is a chorpus. Every lorpus is a lempus. Every gwompus is a quimpus. Every gwompus is a bompus. Every numpus is a wumpus. Every shumpus is a kerpus. Every gwompus is a storpus. Every sterpus is a impus. Every storpus is a lorpus. Rex is a jelpus. Is Rex a rompus or lempus?
+  Expected Answer: Rex is a rompus.
+  Generated Answer: [NO GENERATION]
+  Expected Answer (decoded from tokens): Rex is a rompus.
+  Last 5 tokens decoded: [EMPTY]
+
+Sample 5: Wrong
+  Question: Stella is a gerpus. Every impus is a gorpus. Every terpus is a fompus. Davis is a dumpus. Every scrompus is a gerpus. Fae is a zhorpus. Every wumpus is a impus. Every numpus is a gerpus. Every terpus is a storpus. Every impus is a fompus. Every dumpus is a gorpus. Every zhorpus is a scrompus. Every numpus is a dumpus. Tom is a bompus. Every bompus is a terpus. Every storpus is a numpus. Every storpus is a rorpus. Every wumpus is a vumpus. Tom is a terpus. Every terpus is a numpus. Every storpus is a impus. Every bompus is a storpus. Fae is a boompus. Every rorpus is a gerpus. Every bompus is a brimpus. Every storpus is a wumpus. Every rorpus is a tumpus. Every rorpus is a wumpus. Every wumpus is a gorpus. Every storpus is a shumpus. Every dumpus is a impus. Is Tom a boompus or vumpus?
+  Expected Answer: Tom is a vumpus.
+  Generated Answer: [NO GENERATION]
+  Expected Answer (decoded from tokens): Tom is a vumpus.
+  Last 5 tokens decoded: [EMPTY]
+
+Sample 6: Wrong
+  Question: Every boompus is a brimpus. Tom is a yumpus. Every rorpus is a sterpus. Every numpus is a impus. Stella is a boompus. Stella is a shumpus. Every numpus is a gerpus. Tom is a scrompus. Every jompus is a hilpus. Every scrompus is a gerpus. Every scrompus is a felpus. Stella is a brimpus. Tom is a numpus. Every rorpus is a gorpus. Every zumpus is a sterpus. Every numpus is a rempus. Every shumpus is a zumpus. Tom is a impus. Every scrompus is a rempus. Every zumpus is a yumpus. Every scrompus is a impus. Every gorpus is a yumpus. Every rorpus is a brimpus. Every rempus is a impus. Every felpus is a impus. Every gerpus is a wumpus. Eva is a quimpus. Every boompus is a rorpus. Every gorpus is a zumpus. Every gorpus is a lempus. Every gorpus is a timpus. Every lempus is a jompus. Is Stella a wumpus or hilpus?
+  Expected Answer: Stella is a hilpus.
+  Generated Answer: [NO GENERATION]
+  Expected Answer (decoded from tokens): Stella is a hilpus.
+  Last 5 tokens decoded: [EMPTY]
+
+Sample 7: Wrong
+  Question: Every jompus is a jelpus. Every storpus is a shumpus. Every bompus is a jompus. Every zhorpus is a vumpus. Every bompus is a gorpus. Every grimpus is a boompus. Every kerpus is a shumpus. Carol is a vumpus. Carol is a bompus. Every jompus is a vumpus. Every jompus is a yerpus. Every jelpus is a vumpus. Every jompus is a rompus. Every zhorpus is a jelpus. Every brimpus is a grimpus. Every bompus is a lempus. Fae is a brimpus. Every grimpus is a storpus. Every grimpus is a kerpus. Every zhorpus is a yimpus. Every jompus is a yimpus. Eva is a lempus. Every brimpus is a storpus. Gabriel is a gorpus. Every boompus is a lempus. Carol is a jompus. Every jelpus is a zumpus. Every vumpus is a gwompus. Every storpus is a dumpus. Every jelpus is a rompus. Every bompus is a zhorpus. Every zhorpus is a rompus. Every brimpus is a shumpus. Every storpus is a gorpus. Every bompus is a vumpus. Every brimpus is a kerpus. Is Fae a yerpus or dumpus?
+  Expected Answer: Fae is a dumpus.
+  Generated Answer: [NO GENERATION]
+  Expected Answer (decoded from tokens): Fae is a dumpus.
+  Last 5 tokens decoded: [EMPTY]
+
+Sample 8: Wrong
+  Question: Every zhorpus is a hilpus. Every jompus is a fompus. Stella is a bompus. Davis is a dumpus. Every jompus is a vumpus. Stella is a zhorpus. Every rorpus is a fompus. Stella is a jompus. Every jompus is a bompus. Every timpus is a tumpus. Every zhorpus is a fompus. Every zumpus is a numpus. Every sterpus is a boompus. Every fompus is a rempus. Every boompus is a dumpus. Every zhorpus is a rorpus. Every vumpus is a grimpus. Every wumpus is a zumpus. Davis is a kerpus. Every jompus is a numpus. Every jompus is a kerpus. Every jompus is a timpus. Davis is a sterpus. Every fompus is a vumpus. Every rempus is a vumpus. Every lorpus is a quimpus. Davis is a worpus. Every rorpus is a rempus. Every zhorpus is a wumpus. Every timpus is a hilpus. Every fompus is a wumpus. Every lorpus is a dumpus. Every boompus is a lorpus. Every worpus is a dumpus. Stella is a kerpus. Every rempus is a numpus. Every rorpus is a lempus. Is Davis a quimpus or bompus?
+  Expected Answer: Davis is a quimpus.
+  Generated Answer: [NO GENERATION]
+  Expected Answer (decoded from tokens): Davis is a quimpus.
+  Last 5 tokens decoded: [EMPTY]
+
+Sample 9: Wrong
+  Question: Every zhorpus is a bompus. Every storpus is a gorpus. Every lempus is a scrompus. Every bompus is a lempus. Every timpus is a rompus. Every storpus is a scrompus. Every bompus is a rompus. Every rompus is a hilpus. Every yerpus is a rorpus. Every scrompus is a yerpus. Every bompus is a sterpus. Every rompus is a yerpus. Every zhorpus is a terpus. Every brimpus is a worpus. Alex is a tumpus. Every bompus is a yimpus. Every yerpus is a boompus. Every shumpus is a brimpus. Every timpus is a storpus. Every yimpus is a felpus. Every timpus is a hilpus. Every timpus is a lempus. Alex is a bompus. Alex is a hilpus. Fae is a shumpus. Every boompus is a gwompus. Alex is a lempus. Every rompus is a felpus. Every lempus is a gorpus. Every zhorpus is a lempus. Alex is a zhorpus. Every zhorpus is a timpus. Every yimpus is a boompus. Every timpus is a gorpus. Is Alex a rorpus or worpus?
+  Expected Answer: Alex is a rorpus.
+  Generated Answer: [NO GENERATION]
+  Expected Answer (decoded from tokens): Alex is a rorpus.
+  Last 5 tokens decoded: [EMPTY]
+
+
+=== Summary ===
+Total samples: 500
+Correct: 0
+Wrong: 10
+Accuracy: 0.00%
+Error rate: 2.00%
